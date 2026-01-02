@@ -1,0 +1,51 @@
+# --- Rust / Cargo ---
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# If this is a library, you MAY want to commit Cargo.lock
+# If this is a binary/application, it is common to ignore it
+
+# --- Rustfmt / Clippy ---
+.rustfmt.toml.bk
+
+# --- IDEs and Editors ---
+# VS Code
+.vscode/
+
+# IntelliJ / CLion
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Environment / Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Coverage / Profiling ---
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+
+# --- Binaries ---
+*.exe
+*.dll
+*.so
+*.dylib
