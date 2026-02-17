@@ -31,7 +31,7 @@ Cargo.lock
 Thumbs.db
 
 # --- Logs ---
-*.log
+# *.log
 
 # --- Environment / Secrets ---
 .env
